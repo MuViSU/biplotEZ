@@ -744,8 +744,9 @@ colours, plotting characters and expansion of the samples.</p>
 <div id="additional-example" class="section level2" number="3.7">
 <h2><span class="header-section-number">3.7</span> Additional
 example</h2>
-<p>Consider the South African Crime data set 2008, extracted from the
-South African police website <a href="http://www.saps.gov.za/">http://www.saps.gov.za/</a>. <span class="citation">Gower et al. (2011)</span> :312.</p>
+<p>Consider the South African Crime data set as shown in <span class="citation">Gower et al. (2011)</span>: 312, which is an excerpt
+from the public South African police data published for the period
+2001-2008.</p>
 <div class="sourceCode" id="cb16"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb16-1"><a href="#cb16-1" tabindex="-1"></a>SACrime <span class="ot">&lt;-</span> <span class="fu">matrix</span>(<span class="fu">c</span>(<span class="dv">1235</span>,<span class="dv">432</span>,<span class="dv">1824</span>,<span class="dv">1322</span>,<span class="dv">573</span>,<span class="dv">588</span>,<span class="dv">624</span>,<span class="dv">169</span>,<span class="dv">629</span>,<span class="dv">34479</span>,<span class="dv">16833</span>,<span class="dv">46993</span>,<span class="dv">30606</span>,<span class="dv">13670</span>,</span>
 <span id="cb16-2"><a href="#cb16-2" tabindex="-1"></a>              <span class="dv">16849</span>,<span class="dv">15861</span>,<span class="dv">9898</span>,<span class="dv">24915</span>,<span class="dv">2160</span>,<span class="dv">939</span>,<span class="dv">5257</span>,<span class="dv">4946</span>,<span class="dv">722</span>,<span class="dv">1271</span>,<span class="dv">881</span>,<span class="dv">775</span>,<span class="dv">1844</span>,<span class="dv">5946</span>,</span>
 <span id="cb16-3"><a href="#cb16-3" tabindex="-1"></a>              <span class="dv">4418</span>,<span class="dv">15117</span>,<span class="dv">10258</span>,<span class="dv">5401</span>,<span class="dv">4273</span>,<span class="dv">4987</span>,<span class="dv">1956</span>,<span class="dv">10639</span>,<span class="dv">29508</span>,<span class="dv">15705</span>,<span class="dv">62703</span>,<span class="dv">37203</span>,</span>
@@ -763,16 +764,27 @@ South African police website <a href="http://www.saps.gov.za/">http://www.saps.g
 <span id="cb16-15"><a href="#cb16-15" tabindex="-1"></a><span class="fu">names</span>(<span class="fu">dimnames</span>(SACrime))[[<span class="dv">2</span>]] <span class="ot">&lt;-</span> <span class="st">&quot;Crimes&quot;</span></span>
 <span id="cb16-16"><a href="#cb16-16" tabindex="-1"></a>SACrime</span>
 <span id="cb16-17"><a href="#cb16-17" tabindex="-1"></a><span class="co">#&gt;          Crimes</span></span>
-<span id="cb16-18"><a href="#cb16-18" tabindex="-1"></a><span class="co">#&gt; Provinces Arsn  AGBH AtMr  BNRs   BRs CrJk  CmAs  CmRb  DrgR InAs  Mrd PubV Rape   RAC</span></span>
-<span id="cb16-19"><a href="#cb16-19" tabindex="-1"></a><span class="co">#&gt;      ECpe 1235 34479 2160  5946 29508  604 19875  7086  7929  764 3515   88 5499  8939</span></span>
-<span id="cb16-20"><a href="#cb16-20" tabindex="-1"></a><span class="co">#&gt;      FrSt  432 16833  939  4418 15705  156 19885  4193  4525  427  879   59 2628  4501</span></span>
-<span id="cb16-21"><a href="#cb16-21" tabindex="-1"></a><span class="co">#&gt;      Gaut 1824 46993 5257 15117 62703 7466 57153 22152 12348 1501 3674  174 8073 50970</span></span>
-<span id="cb16-22"><a href="#cb16-22" tabindex="-1"></a><span class="co">#&gt;      KZN  1322 30606 4946 10258 37203 3889 29410  9264 24174 1197 4713   76 6502 24290</span></span>
-<span id="cb16-23"><a href="#cb16-23" tabindex="-1"></a><span class="co">#&gt;      Limp  573 13670  722  5401 11857  203 11024  3760  3198  215  696   31 2816  2447</span></span>
-<span id="cb16-24"><a href="#cb16-24" tabindex="-1"></a><span class="co">#&gt;      Mpml  588 16849 1271  4273 18855  664 12202  4752  1770  251  835   61 2635  5907</span></span>
-<span id="cb16-25"><a href="#cb16-25" tabindex="-1"></a><span class="co">#&gt;      NWst  624 15861  881  4987 14722  291 10406  3863  7004  345  917  117 3017  5528</span></span>
-<span id="cb16-26"><a href="#cb16-26" tabindex="-1"></a><span class="co">#&gt;      NCpe  169  9898  775  1956  4924    5  5431  1337  2201  213  422   32 1020  1175</span></span>
-<span id="cb16-27"><a href="#cb16-27" tabindex="-1"></a><span class="co">#&gt;      WCpe  629 24915 1844 10639 42376  923 32663  8578 45985 1850 2836  257 4000 14555</span></span></code></pre></div>
+<span id="cb16-18"><a href="#cb16-18" tabindex="-1"></a><span class="co">#&gt; Provinces Arsn  AGBH AtMr  BNRs   BRs CrJk  CmAs  CmRb  DrgR InAs  Mrd PubV</span></span>
+<span id="cb16-19"><a href="#cb16-19" tabindex="-1"></a><span class="co">#&gt;      ECpe 1235 34479 2160  5946 29508  604 19875  7086  7929  764 3515   88</span></span>
+<span id="cb16-20"><a href="#cb16-20" tabindex="-1"></a><span class="co">#&gt;      FrSt  432 16833  939  4418 15705  156 19885  4193  4525  427  879   59</span></span>
+<span id="cb16-21"><a href="#cb16-21" tabindex="-1"></a><span class="co">#&gt;      Gaut 1824 46993 5257 15117 62703 7466 57153 22152 12348 1501 3674  174</span></span>
+<span id="cb16-22"><a href="#cb16-22" tabindex="-1"></a><span class="co">#&gt;      KZN  1322 30606 4946 10258 37203 3889 29410  9264 24174 1197 4713   76</span></span>
+<span id="cb16-23"><a href="#cb16-23" tabindex="-1"></a><span class="co">#&gt;      Limp  573 13670  722  5401 11857  203 11024  3760  3198  215  696   31</span></span>
+<span id="cb16-24"><a href="#cb16-24" tabindex="-1"></a><span class="co">#&gt;      Mpml  588 16849 1271  4273 18855  664 12202  4752  1770  251  835   61</span></span>
+<span id="cb16-25"><a href="#cb16-25" tabindex="-1"></a><span class="co">#&gt;      NWst  624 15861  881  4987 14722  291 10406  3863  7004  345  917  117</span></span>
+<span id="cb16-26"><a href="#cb16-26" tabindex="-1"></a><span class="co">#&gt;      NCpe  169  9898  775  1956  4924    5  5431  1337  2201  213  422   32</span></span>
+<span id="cb16-27"><a href="#cb16-27" tabindex="-1"></a><span class="co">#&gt;      WCpe  629 24915 1844 10639 42376  923 32663  8578 45985 1850 2836  257</span></span>
+<span id="cb16-28"><a href="#cb16-28" tabindex="-1"></a><span class="co">#&gt;          Crimes</span></span>
+<span id="cb16-29"><a href="#cb16-29" tabindex="-1"></a><span class="co">#&gt; Provinces Rape   RAC</span></span>
+<span id="cb16-30"><a href="#cb16-30" tabindex="-1"></a><span class="co">#&gt;      ECpe 5499  8939</span></span>
+<span id="cb16-31"><a href="#cb16-31" tabindex="-1"></a><span class="co">#&gt;      FrSt 2628  4501</span></span>
+<span id="cb16-32"><a href="#cb16-32" tabindex="-1"></a><span class="co">#&gt;      Gaut 8073 50970</span></span>
+<span id="cb16-33"><a href="#cb16-33" tabindex="-1"></a><span class="co">#&gt;      KZN  6502 24290</span></span>
+<span id="cb16-34"><a href="#cb16-34" tabindex="-1"></a><span class="co">#&gt;      Limp 2816  2447</span></span>
+<span id="cb16-35"><a href="#cb16-35" tabindex="-1"></a><span class="co">#&gt;      Mpml 2635  5907</span></span>
+<span id="cb16-36"><a href="#cb16-36" tabindex="-1"></a><span class="co">#&gt;      NWst 3017  5528</span></span>
+<span id="cb16-37"><a href="#cb16-37" tabindex="-1"></a><span class="co">#&gt;      NCpe 1020  1175</span></span>
+<span id="cb16-38"><a href="#cb16-38" tabindex="-1"></a><span class="co">#&gt;      WCpe 4000 14555</span></span></code></pre></div>
 <div class="sourceCode" id="cb17"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb17-1"><a href="#cb17-1" tabindex="-1"></a><span class="fu">biplot</span>(SACrime, <span class="at">center =</span> <span class="cn">FALSE</span>) <span class="sc">|&gt;</span> </span>
 <span id="cb17-2"><a href="#cb17-2" tabindex="-1"></a>  <span class="fu">CA</span>(<span class="at">variant =</span> <span class="st">&quot;Symmetric&quot;</span>, <span class="at">lambda.scal =</span> <span class="cn">TRUE</span>) <span class="sc">|&gt;</span> </span>
 <span id="cb17-3"><a href="#cb17-3" tabindex="-1"></a>  <span class="fu">samples</span>(<span class="at">col =</span> <span class="fu">c</span>(<span class="st">&quot;cyan&quot;</span>,<span class="st">&quot;purple&quot;</span>), <span class="at">pch =</span> <span class="fu">c</span>(<span class="dv">15</span>,<span class="dv">17</span>), </span>
