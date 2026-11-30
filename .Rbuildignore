@@ -20,3 +20,4 @@
 ^Rplots\.pdf$
 ^.*\.tar\.gz$
 ^\.quarto$
+^cran-comments\.md$

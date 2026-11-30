@@ -22,7 +22,7 @@ An object of class \code{biplot} with the translated distances appended under bp
 Automatically or manually translate the axes away from the center of the plot
 }
 \details{
-This function uses the same algorithm implemented in \code{\link[bipl5]{TDAbiplot}}
+This function uses the same algorithm.
 in the \code{bipl5} package. It translates the axes out of the center of the plot.
 Correlated axes generally gets translated in the same direction.
 
