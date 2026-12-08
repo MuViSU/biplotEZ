@@ -225,7 +225,7 @@ biplot(state.x77, scaled = TRUE) |>
 
 We can also make use of the functionality of the `ggrepel` package to place the labels.
 
-```{r}
+```{r, eval = requireNamespace("ggrepel", quietly = TRUE)}
 biplot(state.x77, scaled = TRUE) |> 
   CVA(classes = state.division) |> 
   samples (label = "ggrepel", label.cex=0.65) |> 
@@ -235,7 +235,7 @@ biplot(state.x77, scaled = TRUE) |>
 # The function `classify()`
 Classification regions can be added to the CVA biplot with the function `classify()`. The argument `classify.regions` must be set equal to `TRUE` to render the regions in the plot. Other arguments such as `col`, `opacity` and `borders` allows to change the aesthetics of the regions. 
 
-```{r}
+```{r, eval = requireNamespace("caret", quietly = TRUE)}
 biplot(state.x77, scaled = TRUE) |> 
   CVA(classes = state.division) |>
   classify(classify.regions = TRUE,opacity = 0.2) |> 

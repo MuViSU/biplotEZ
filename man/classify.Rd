@@ -35,6 +35,8 @@ A list object called \code{classify} appended to the object of class \code{biplo
 Classify samples into classes
 }
 \examples{
+\dontshow{if (requireNamespace("caret", quietly = TRUE)) withAutoprint(\{ # examplesIf}
 biplot(iris[,1:4],classes = iris[,5]) |> CVA() |> axes(col="black") |> 
   classify(col=c("red","blue","orange"),opacity=0.1) |> plot()
+\dontshow{\}) # examplesIf}
 }

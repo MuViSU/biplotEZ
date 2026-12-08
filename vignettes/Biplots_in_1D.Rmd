@@ -55,7 +55,7 @@ CVA models can be employed as a classifier. New observations are classified to t
 
 
 
-```{r}
+```{r, eval = requireNamespace("caret", quietly = TRUE)}
 bp <- biplot(iris) |> CVA(classes = iris[,5],dim.biplot = 1)|>
   axes(col="black") |> 
   classify(borders = TRUE,opacity = 1)|>plot()
@@ -64,7 +64,7 @@ bp <- biplot(iris) |> CVA(classes = iris[,5],dim.biplot = 1)|>
 
 The `print()` function provides the misclassification rate, as well as the confusion matrix, of the CVA classifier applied to the training data.
 
-```{r}
+```{r, eval = requireNamespace("caret", quietly = TRUE)}
 print(bp)
 ```
 
@@ -212,7 +212,7 @@ biplot(iris) |> PCA(group.aes  = iris[,5],dim.biplot = 1, show.class.means = TRU
 For the CVA biplot `legend.type` also displays a legend for classification regions if `
 
 
-```{r}
+```{r, eval = requireNamespace("caret", quietly = TRUE)}
 bp <- biplot(iris) |> CVA(classes  = iris[,5],dim.biplot = 1, show.class.means = TRUE) |>
   axes(col="black") |> classify() |> density1D() |> samples(opacity=0.5)|> alpha.bags()|>
   legend.type(samples = TRUE,means = TRUE, bags = TRUE, regions = TRUE, new=TRUE) |> plot(engine = "base") #

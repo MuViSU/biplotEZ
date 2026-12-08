@@ -1083,7 +1083,7 @@ prediction <- function (bp, predict.samples=NULL,predict.means=NULL,predict.news
 #' 
 #' @export
 #'
-#' @examples
+#' @examplesIf requireNamespace("caret", quietly = TRUE)
 #' biplot(iris[,1:4],classes = iris[,5]) |> CVA() |> axes(col="black") |> 
 #'   classify(col=c("red","blue","orange"),opacity=0.1) |> plot()
 classify <- function(bp, classify.regions = TRUE, col=ez.col, opacity=0.4, borders = FALSE)

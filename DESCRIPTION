@@ -33,18 +33,18 @@ VignetteBuilder: knitr
 Config/testthat/edition: 3
 Suggests: 
     caret,
-    cluster,
     ggrepel,
     knitr,
-    MASS,
     RColorBrewer,
     rgl,
     rmarkdown
 Imports: 
+    cluster,
     geometry,
     ggplot2,
     graphics,
     grDevices,
+    MASS,
     plotrix,
     Rcpp,
     splines,
