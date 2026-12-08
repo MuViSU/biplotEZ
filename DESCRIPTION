@@ -34,20 +34,32 @@ VignetteBuilder: knitr
 Config/testthat/edition: 3
 Suggests: 
     caret,
+<<<<<<< HEAD
     cluster,
     geometry,
+=======
+>>>>>>> d82056ecd636691867915a92fb5e64adeff404bc
     ggrepel,
     grid,
     knitr,
+<<<<<<< HEAD
     MASS,
     R.devices,
+=======
+>>>>>>> d82056ecd636691867915a92fb5e64adeff404bc
     RColorBrewer,
     rgl,
     rmarkdown
 Imports: 
+<<<<<<< HEAD
+=======
+    cluster,
+    geometry,
+>>>>>>> d82056ecd636691867915a92fb5e64adeff404bc
     ggplot2,
     graphics,
     grDevices,
+    MASS,
     plotrix,
     Rcpp,
     splines,

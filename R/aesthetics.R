@@ -65,8 +65,10 @@
 #'   samples(col="purple",pch=NA, opacity=0.5, label = TRUE, 
 #'           label.name = paste("s:",1:150, sep="")) |> 
 #'   plot()
-#' biplot(iris[,1:4]) |> PCA() |> 
-#'   samples(col="purple",pch=NA, opacity=0.5, label = "ggrepel") |> plot()
+#' if (requireNamespace("ggrepel", quietly = TRUE)) {
+#'   biplot(iris[,1:4]) |> PCA() |> 
+#'     samples(col="purple",pch=NA, opacity=0.5, label = "ggrepel") |> plot()
+#' }
 #' 
 samples <- function (bp,  which = 1:bp$g, col = ez.col, pch = 16, 
                      cex = 1, label = FALSE, label.name = NULL, 

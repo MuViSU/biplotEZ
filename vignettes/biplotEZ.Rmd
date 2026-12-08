@@ -301,7 +301,7 @@ biplot(state.x77, scaled = TRUE) |> PCA() |>
 
 We can use the arguments `label.cex`, `label.side` and `label.offset` to make the plot more legible with a little effort. We can also make use of the functionality of the `ggrepel` package to place the labels.
 
-```{r}
+```{r, eval = requireNamespace("ggrepel", quietly = TRUE)}
 biplot(state.x77, scaled = TRUE) |> PCA() |> 
   samples (label = "ggrepel") |> plot()
 ```
