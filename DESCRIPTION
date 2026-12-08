@@ -29,19 +29,22 @@ Depends:
 License: MIT + file LICENSE
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+Config/roxygen2/version: 8.1.2
 VignetteBuilder: knitr
 Config/testthat/edition: 3
 Suggests: 
     caret,
     cluster,
+    geometry,
     ggrepel,
+    grid,
     knitr,
     MASS,
+    R.devices,
     RColorBrewer,
     rgl,
     rmarkdown
 Imports: 
-    geometry,
     ggplot2,
     graphics,
     grDevices,
@@ -54,4 +57,3 @@ Imports:
 NeedsCompilation: yes
 LinkingTo: 
     Rcpp
-Config/roxygen2/version: 8.1.0
